@@ -1,0 +1,135 @@
+/* Definição de fontes */
+@font-face {
+  font-family: "Unbounded";
+  src: url(../fonts/Unbounded-Bold.ttf) format("truetype");
+  font-weight: 700; /* Peso da fonte */
+  font-style: normal; /* Estilo da fonte */
+  font-display: swap; /*Faz o texto aparecer imediatamente com uma fonte substituta enquanto a fonte personalizada carrega em segundo plano, trocando por ela depois. Evita que o texto fique invisível durante o carregamento.*/
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url(../fonts/Poppins-Regular.ttf) format("truetype");
+  font-weight: 400; /* Peso da fonte */
+  font-style: normal; /* Estilo da fonte */
+  font-display: swap;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Início estilo Desktop */
+body {
+  background-color: #0e1014;
+  color: #ffffff;
+}
+
+header img {
+  display: block;
+  margin: 75px 0 0 360px; /*Margem superior, direita, inferior e esquerda*/
+}
+
+h1 {
+  font-size: 64px;
+  font-family: "Unbounded", sans-serif;
+  text-align: center;
+  margin-top: 60px;
+}
+
+h1 span {
+    color: #9747ff;
+  }
+
+p {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  text-align: center;
+  width: 792px;
+  margin: 24px auto;
+}
+
+a {
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  text-decoration: none;
+  background-color: #9747ff;
+  width: 340px; /*Largura*/
+  height: 66px;
+  display: block; /*Para que o botão não fique na mesma linha da imagem*/
+  text-align: center; /*Alinhamento dentro do botão*/
+  line-height: 66px;
+  border-radius: 36px;
+  margin: 40px auto; /*Margem superior, direita, inferior e esquerda*/
+}
+
+a:hover {
+  background-color: #8233e8;
+}
+
+section img {
+  display: block;
+  width: 792px;
+  height: 446px;
+  margin: 0 auto; /*Centralizar a imagem*/
+}
+
+@media (max-width: 768px) {
+header img {
+  margin: 65px 0 0 60px;
+}
+
+p {
+  width: 648px;
+}
+}
+
+@media (max-width:375px) {
+  header img { 
+    margin: 32px 0 0 16px;
+
+  }
+  h1 {
+    font-size: 40px;
+  }
+  p {
+    font-size: 20px;
+    width: 340px;
+  }
+
+  a {
+    font-size: 20px;
+    width: 230px;
+
+  }
+  section img {
+    width: 340px;
+    height: 230px;
+  }
+}
+
+
+/*Anotações gerais*/
+/* 
+width: 340px; /*Largura
+height: 66px; /*Altura
+
+.cor-branca {
+color: #FFFFFF;
+}
+    Criando classe
+
+/*
+        hexadecimal #ff0000
+        nomeada: red;
+        rgb(255,0,0);
+*/
+
+/*Podemos usar as propriedades text-aling mais line-height que juntas vão alinhar o texto ao centro e colocar a altura da linha desse texto do tamanho do botão, onde possso usar a proriedade de padding adicionando um espaçamento interno dentro dele.*/
+
+/*A imagem é um elemento inline block e o botão é configurado para ser um elemento block, então o botão vai ocupar toda a linha disponível.*/
+
+/*Vamos trabalhar com margem para alinhar elementos de bloco, como o botão.*/
